@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FitZone Gym</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>FITZONE GYM</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#plans">Plans</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Home Section -->
+<section id="home" class="hero">
+    <h2>Transform Your Body</h2>
+    <p>Join the best gym in your city</p>
+    <button onclick="joinNow()">Join Now</button>
+</section>
+
+<!-- About Section -->
+<section id="about">
+    <h2>About Us</h2>
+    <img src="C:\Users\HP\Pictures\gym.jpg" width="900">
+    <p>FitZone Gym provides world-class fitness training with certified trainers and modern equipment.</p>
+</section>
+
+<!-- Services -->
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="card">Weight Training</div>
+    <div class="card">Cardio Training</div>
+    <div class="card">Personal Training</div>
+    <div class="card">Yoga Classes</div>
+</section>
+
+<!-- Plans -->
+<section id="plans">
+    <h2>Membership Plans</h2>
+    <div class="plan">Basic - ₹999/month</div>
+    <div class="plan">Standard - ₹1499/month</div>
+    <div class="plan">Premium - ₹1999/month</div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2>Contact Us</h2>
+    <form onsubmit="return validateForm()">
+        <input type="text" id="name" placeholder="Your Name"><br>
+        <input type="email" id="email" placeholder="Your Email"><br>
+        <textarea id="message" placeholder="Your Message"></textarea><br>
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

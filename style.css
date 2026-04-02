@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    text-align: center;
+}
+
+header {
+    background : black;
+    background-image: "C:\Users\HP\Pictures\gym.jpg";
+    color: white;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+.hero {
+    background: linear-gradient(to right, black, gray);
+    color: white;
+    padding: 100px;
+}
+
+section {
+    padding: 40px;
+}
+
+.card {
+    display: inline-block;
+    background: lightgray;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.plan {
+    background: orange;
+    margin: 10px;
+    padding: 20px;
+    color: white;
+    border-radius: 10px;
+}
+
+input, textarea {
+    width: 250px;
+    padding: 10px;
+    margin: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: orange;
+}
